@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>A Christmas Wish for You, Julie ❤️</title>
+    <meta name="theme-color" content="#03132f" />
+    <meta
+      name="description"
+      content="A little Christmas world for Julie, made with love by James Traigo."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="assets/art/heart.svg" />
+    <link
+      rel="preload"
+      href="assets/fonts/cormorant-garamond-latin-500-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/great-vibes-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/vendor/gsap.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="entrance">
+    <!-- Local SVG symbols stay crisp and usable without an icon service. -->
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-heart" viewBox="0 0 24 24">
+          <path
+            d="M12 21C9 18.4 2 13.6 2 8a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 5.6-7 10.4-10 13Z"
+          />
+        </symbol>
+        <symbol id="i-note" viewBox="0 0 24 24">
+          <path d="M9 17.5V5l12-2v12.5M9 9l12-2" />
+          <ellipse cx="6" cy="18" rx="3.1" ry="2.5" />
+          <ellipse cx="18" cy="16" rx="3.1" ry="2.5" />
+        </symbol>
+        <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor" /></symbol>
+        <symbol id="i-pause" viewBox="0 0 24 24">
+          <path stroke-width="3.6" d="M8 5v14m8-14v14" />
+        </symbol>
+        <symbol id="i-volume" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14" />
+        </symbol>
+        <symbol id="i-muted" viewBox="0 0 24 24">
+          <path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6" />
+        </symbol>
+        <symbol id="i-gift" viewBox="0 0 24 24">
+          <rect x="2" y="8" width="20" height="4" rx="1" />
+          <path d="M4 12v9h16v-9M12 8v13M12 8C1 8 4-2 9 3q2 2 3 5c11 0 8-10 3-5q-2 2-3 5Z" />
+        </symbol>
+        <symbol id="i-snow" viewBox="0 0 24 24">
+          <path
+            d="M12 1v22M2.5 6.5l19 11m-19 0 19-11M9 3l3 3 3-3M9 21l3-3 3 3M3 10.1l3.8-1.2L6 5M18 19l-.8-3.9 3.8-1.2M3 13.9l3.8 1.2L6 19M18 5l-.8 3.9 3.8 1.2"
+          />
+        </symbol>
+        <symbol id="i-star" viewBox="0 0 24 24">
+          <path d="m12 2 3 6.3 7 1-5 4.9 1.2 7-6.2-3.3-6.2 3.3L7 14.2 2 9.3l7-1Z" />
+        </symbol>
+        <symbol id="i-tree" viewBox="0 0 24 24">
+          <path d="m12 2 5 7h-2l4 5h-2l4 5H3l4-5H5l4-5H7Z" />
+          <path d="M12 19v3M9 14l5-2m-5 5 7-2" />
+        </symbol>
+        <symbol id="i-letter" viewBox="0 0 24 24">
+          <rect x="2" y="4.5" width="20" height="15" rx="2" />
+          <path d="m3 6 9 7 9-7M3 18l6-6m12 6-6-6" />
+        </symbol>
+        <symbol id="i-bauble" viewBox="0 0 24 24">
+          <circle cx="12" cy="14" r="8" />
+          <path d="M9.7 6V3h4.6v3M12 3V1M4 12l4 3 4-3 4 3 4-3M5 17h14" />
+        </symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24">
+          <rect x="3" y="3" width="7" height="7" rx="2" />
+          <rect x="14" y="3" width="7" height="7" rx="2" />
+          <rect x="3" y="14" width="7" height="7" rx="2" />
+          <rect x="14" y="14" width="7" height="7" rx="2" />
+        </symbol>
+        <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7" /></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" /></symbol>
+        <symbol id="i-dove" viewBox="0 0 24 24">
+          <path
+            d="M4 20c3-3 2-4 1-6C2 9 2 6 3 3c5 2 8 6 8 10 3 0 3-5 6-5q2 0 3 2l2 1-2 1c-3 8-8 6-12 7Z"
+          />
+          <path d="M6 5q1-2 3-3 4 3 4 8" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6" stroke-width="2.3" /></symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24">
+          <path
+            d="M12 0C13 10 14 11 24 12 14 13 13 14 12 24 11 14 10 13 0 12 10 11 11 10 12 0Z"
+            fill="currentColor"
+            stroke="none"
+          />
+        </symbol>
+        <symbol id="i-picture" viewBox="0 0 24 24">
+          <rect x="2" y="3" width="20" height="18" rx="2" />
+          <circle cx="8" cy="9" r="2" />
+          <path d="m22 16-6-5-10 10" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <div id="landscape" aria-hidden="true">
+      <div id="painting">
+        <picture>
+          <source media="(max-aspect-ratio: 1/1)" srcset="assets/art/noel-tall.webp" />
+          <img src="assets/art/noel.webp" alt="" fetchpriority="high" />
+        </picture>
+        <div class="tree-glow"></div>
+      </div>
+      <div class="shade"></div>
+    </div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <canvas id="magic" aria-hidden="true"></canvas>
+
+    <audio id="song" preload="none" src="assets/music/christmas-song.mp3" loop></audio>
+    <header class="floating" aria-label="Story controls">
+      <button id="home" class="glass compact" type="button" data-go="world" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-grid" /></svg><span>Menu</span>
+      </button>
+      <div class="tools">
+        <button
+          type="button"
+          id="motion"
+          class="glass circle"
+          title="Pause animations"
+          aria-label="Pause animations"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-snow" /></svg>
+        </button>
+        <div class="glass music" role="group" aria-label="Background music">
+          <button id="play" type="button" aria-label="Play music" title="Play music">
+            <svg class="icon" aria-hidden="true"><use href="#i-note" /></svg>
+            <span id="music-label">Music off</span>
+            <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          </button>
+          <button type="button" id="mute" aria-label="Mute music" title="Mute music" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-volume" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div id="notice" role="status"></div>
+
+    <main id="story">
+      <section id="entrance" class="scene" aria-label="A Christmas Surprise">
+        <button
+          class="find by-tree"
+          type="button"
+          data-secret="heart"
+          aria-label="A little heart beside the tree"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-heart" /></svg>
+        </button>
+        <div class="welcome">
+          <button type="button" class="keepsake" aria-label="Open the sealed Christmas letter">
+            <span class="glints" aria-hidden="true"></span>
+            <span class="envelope" aria-hidden="true">
+              <span class="inside"></span><span class="insert">Dear Julie, <span>♥</span></span>
+              <img class="pocket" src="assets/art/letter.webp" alt="" width="540" height="360" />
+              <img class="flap" src="assets/art/letter.webp" alt="" width="540" height="360" />
+            </span>
+          </button>
+          <h1 tabindex="-1">
+            A Christmas Wish
+            <span class="script-title"
+              >for You, Julie<svg class="ink-heart" aria-hidden="true" viewBox="0 0 61 58">
+                <path
+                  d="M16 46C10 39-1 13 10 9c8-3 13 9 14 17C30 12 45-3 53 5c11 10-11 30-30 41-7 4-13 7-19 8"
+                /></svg
+            ></span>
+          </h1>
+          <div class="ornate" aria-hidden="true"><b></b><span>♥</span><b></b></div>
+          <p class="lead">Someone has a special Christmas wish for you...</p>
+          <p class="sub">This little Christmas surprise was made with all my heart, Julie.</p>
+          <button
+            id="open"
+            class="ruby"
+            type="button"
+            aria-label="Open Your Christmas Surprise, Julie 🎁"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-gift" /></svg>
+            <span>Open Your Christmas Surprise, Julie</span>
+          </button>
+          <p class="sig">Created with love by <span>James Traigo</span></p>
+        </div>
+      </section>
+
+      <section id="world" class="scene" aria-labelledby="world-title" hidden>
+        <div class="chapter world-body">
+          <button
+            class="find ornament"
+            type="button"
+            data-secret="bauble"
+            aria-label="A Christmas ornament"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-bauble" /></svg>
+          </button>
+          <h2 id="world-title" tabindex="-1">A Little <em>Christmas World</em></h2>
+          <p class="intro">Welcome, Julie. I made this little world just for you.</p>
+          <nav class="chapters" aria-label="A Little Christmas World">
+            <button type="button" data-go="memories">
+              <span aria-hidden="true">🎄</span>Our Christmas Memories
+            </button>
+            <button type="button" data-go="letter">
+              <span aria-hidden="true">💌</span>A Letter From James
+            </button>
+            <button type="button" data-go="question">
+              <span aria-hidden="true">❤️</span>A Question About Us
+            </button>
+            <button type="button" data-go="secrets">
+              <span aria-hidden="true">🎁</span>Secret Christmas Messages
+            </button>
+            <button type="button" data-go="wish">
+              <span aria-hidden="true">⭐</span>My Christmas Wish
+            </button>
+          </nav>
+          <button class="quiet" type="button" data-go="ending">Until Our Next Christmas</button>
+        </div>
+      </section>
+
+      <section id="memories" class="scene" aria-labelledby="mem-title" hidden>
+        <div class="chapter album">
+          <button
+            class="find snow-charm"
+            type="button"
+            data-secret="snow"
+            aria-label="A glistening snowflake"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-snow" /></svg>
+          </button>
+          <h2 id="mem-title" tabindex="-1">Our Christmas <em>Memories</em></h2>
+          <p class="intro">Open a photograph to read the note I tucked inside.</p>
+          <!-- The three one-pixel JPEGs are deliberately blank. Replace them with your photos. -->
+          <div class="photos">
+            <button class="frame" type="button" data-photo="0" aria-label="Open memory, Your smile">
+              <span class="print"
+                ><img src="assets/images/photo1.jpg" alt="Julie and James, a favorite smile" /><span
+                  class="empty"
+                  aria-hidden="true"
+                  ><svg class="icon"><use href="#i-picture" /></svg>Our first photo</span
+                ></span
+              >
+              <span class="caption">Your smile</span>
+            </button>
+            <button
+              class="frame"
+              type="button"
+              data-photo="1"
+              aria-label="Open memory, A little moment"
+            >
+              <span class="print"
+                ><img
+                  src="assets/images/photo2.jpg"
+                  alt="Julie and James, a little moment together"
+                /><span class="empty" aria-hidden="true"
+                  ><svg class="icon"><use href="#i-picture" /></svg>Our second photo</span
+                ></span
+              >
+              <span class="caption">A little moment</span>
+            </button>
+            <button class="frame" type="button" data-photo="2" aria-label="Open memory, You and me">
+              <span class="print"
+                ><img src="assets/images/photo3.jpg" alt="Julie and James together" /><span
+                  class="empty"
+                  aria-hidden="true"
+                  ><svg class="icon"><use href="#i-picture" /></svg>Our third photo</span
+                ></span
+              >
+              <span class="caption">You and me</span>
+            </button>
+          </div>
+          <button class="ruby next" type="button" data-go="letter">
+            <svg class="icon" aria-hidden="true"><use href="#i-letter" /></svg>A Letter From James
+          </button>
+        </div>
+      </section>
+
+      <section id="letter" class="scene" aria-labelledby="letter-title" hidden>
+        <div class="chapter stationery">
+          <h2 id="letter-title" tabindex="-1">A Letter <em>From James</em></h2>
+          <div class="reader glass">
+            <button type="button" id="reading">
+              <svg class="icon" aria-hidden="true"><use href="#i-pause" /></svg
+              ><span>Pause reading</span>
+            </button>
+            <button type="button" id="all">Show full letter</button>
+          </div>
+          <article class="paper" aria-label="My letter to Julie">
+            <button
+              class="find gift-charm"
+              data-secret="gift"
+              type="button"
+              aria-label="A tiny wrapped gift"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#i-gift" /></svg>
+            </button>
+            <!-- Edit the letter here. The animated version is made from these paragraphs. -->
+            <div id="words">
+              <p>Dear Julie,</p>
+              <p>Merry Christmas, my baby.</p>
+              <p>
+                I know that I haven't been the man you deserve. I know there were moments when my
+                actions, words, and behavior hurt you. I am genuinely sorry for being toxic to our
+                relationship and for the times I made things harder instead of making you feel loved,
+                safe, and appreciated.
+              </p>
+              <p>
+                I don't want to make excuses for my mistakes. I want to acknowledge them, learn from
+                them, and take responsibility for the pain I've caused you.
+              </p>
+              <p>
+                This Christmas, one of my biggest wishes isn't something wrapped in a beautiful present.
+                It's the hope that maybe, someday, you could give us another chance.
+              </p>
+              <p>
+                I still hope there's a second chance for me in our relationship. I want to become a
+                better man, not just through promises, but through consistent actions. I want to listen
+                better, understand you more, control my emotions, respect your feelings, and become
+                someone who brings peace rather than pain into your life.
+              </p>
+              <p>
+                I know that saying sorry doesn't automatically erase everything that happened. I
+                understand that rebuilding trust takes time, patience, and effort. I am willing to put
+                in that effort if you are also willing to let me try.
+              </p>
+              <p>
+                Julie, I still believe that what we have is worth fixing. I don't expect you to forget
+                everything overnight, and I don't want to pressure you into making a decision. I just
+                hope that somewhere in your heart, there is still a little room for us to begin again.
+              </p>
+              <p>
+                If I am blessed with another chance, I will do my best to love you more maturely, treat
+                you better, and show you that I am capable of changing.
+              </p>
+              <p>
+                I miss the beautiful moments we shared. I miss us. And more than anything, I hope we can
+                find our way back to happiness.
+              </p>
+              <p>You are one of my greatest Christmas wishes, Julie.</p>
+              <p>I'm sorry for everything. I love you, and I hope we can fix this together.</p>
+              <p>With all my heart,</p>
+              <p>James Traigo ❤️</p>
+            </div>
+            <span class="seal" aria-hidden="true">♥</span>
+          </article>
+          <button class="ruby next" type="button" data-go="question">A Question About Us</button>
+        </div>
+      </section>
+
+      <section id="question" class="scene" aria-labelledby="question-title" hidden>
+        <div class="chapter ask">
+          <h2 id="question-title" tabindex="-1">Can I Ask You <em>Something?</em></h2>
+          <div class="frost">
+            <p class="question-text" id="ask-julie">
+              Julie, if life gives us another opportunity, would you be willing to give our relationship
+              a second chance and allow us to build something healthier and better together?
+            </p>
+            <div class="choices" role="group" aria-labelledby="ask-julie">
+              <button type="button" data-choice="yes" aria-pressed="false">
+                ❤️&nbsp; Yes, let's try again.
+              </button>
+              <button type="button" data-choice="maybe" aria-pressed="false">
+                💗&nbsp; Maybe, but I need time.
+              </button>
+              <button type="button" data-choice="talk" aria-pressed="false">
+                💌&nbsp; I want to talk about us first.
+              </button>
+              <button type="button" data-choice="heal" aria-pressed="false">
+                🕊️&nbsp; I need more time to heal.
+              </button>
+            </div>
+            <div id="answer" aria-live="polite"></div>
+            <p class="permission">You can change your answer or leave this page without answering.</p>
+            <label for="thoughts">Is there anything you want me to understand, James?</label>
+            <textarea
+              id="thoughts"
+              aria-describedby="privacy"
+              rows="3"
+              autocomplete="off"
+              placeholder="Your thoughts, only if you want to write them…"
+            ></textarea>
+            <p class="privacy" id="privacy">
+              Your answer and note stay in this browser. Nothing is sent to James.
+            </p>
+            <div class="save-row">
+              <button class="small" id="save" type="button">Save note here</button>
+              <span id="saved" role="status"></span>
+              <button type="button" class="quiet" id="clear">Clear answer &amp; note</button>
+            </div>
+          </div>
+          <button class="next glass compact" type="button" data-go="secrets">
+            <svg class="icon" aria-hidden="true"><use href="#i-gift" /></svg>Secret Christmas Messages
+          </button>
+        </div>
+      </section>
+
+      <section id="secrets" class="scene" aria-labelledby="secrets-title" hidden>
+        <div class="chapter collection">
+          <h2 id="secrets-title" tabindex="-1">Secret Christmas <em>Messages</em></h2>
+          <p class="intro">I hid five little notes around the village. You can open them here, too.</p>
+          <div class="gifts" role="group" aria-label="Open a keepsake">
+            <button type="button" data-secret="heart">Heart</button>
+            <button type="button" data-secret="bauble">Ornament</button>
+            <button type="button" data-secret="snow">Snowflake</button>
+            <button type="button" data-secret="gift">Present</button>
+            <button type="button" data-secret="star">Star</button>
+          </div>
+          <p class="found" aria-live="polite"></p>
+          <button class="ruby next" type="button" data-go="wish">
+            <svg class="icon" aria-hidden="true"><use href="#i-star" /></svg>My Christmas Wish
+          </button>
+        </div>
+      </section>
+
+      <section id="wish" class="scene" aria-labelledby="wish-title" hidden>
+        <div class="chapter wish-body">
+          <button
+            class="wishing-star"
+            type="button"
+            data-secret="star"
+            aria-label="A glowing Christmas star"
+          >
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <defs>
+                <linearGradient id="gold" x2=".5" y2="1">
+                  <stop stop-color="#fffcec" />
+                  <stop offset=".47" stop-color="#ffeb94" />
+                  <stop offset="1" stop-color="#e59327" />
+                </linearGradient>
+                <path id="ray" d="M100 100 100 5 124 68Z" fill="url(#gold)" stroke="#fff7b5" />
+                <g id="blade">
+                  <use href="#ray" />
+                  <path d="M100 100 100 5 76 68Z" fill="#ea952a" stroke="#fff7b5" />
+                  <path
+                    d="m100 20-13 49 13 20 13-20Z"
+                    stroke-width="1.4"
+                    stroke="#fff3b1"
+                    fill="none"
+                  />
+                </g>
+              </defs>
+              <use href="#blade" />
+              <use href="#blade" transform="rotate(72 100 100)" />
+              <use href="#blade" transform="rotate(144 100 100)" />
+              <use href="#blade" transform="rotate(216 100 100)" />
+              <use href="#blade" transform="rotate(288 100 100)" />
+              <path
+                fill="#fffde1"
+                d="M100 35Q102 98 150 100Q102 102 100 160Q98 102 50 100Q98 98 100 35"
+              />
+            </svg>
+          </button>
+          <h2 id="wish-title" tabindex="-1">My Christmas <em>Wish</em></h2>
+          <p class="wish-text">
+            My only Christmas wish is that we find a way to heal, understand each other, and hopefully
+            write a better chapter together. I cannot change the past, but I can work on becoming a
+            better person for the future.
+          </p>
+          <button class="ruby next" type="button" data-go="ending">
+            <svg class="icon" aria-hidden="true"><use href="#i-letter" /></svg>Until Our Next Christmas
+          </button>
+        </div>
+      </section>
+
+      <section id="ending" class="scene" aria-labelledby="end-title" hidden>
+        <div class="chapter finale">
+          <div class="trio" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span></div>
+          <h2 id="end-title" tabindex="-1">Until Our Next <em>Christmas</em></h2>
+          <article class="last-letter">
+            <p>
+              Whatever happens, Julie, I hope this Christmas brings you genuine happiness, peace, and
+              warmth.
+            </p>
+            <p>Thank you for being part of my life and for all the memories we've shared.</p>
+            <p>
+              I hope this isn't the end of our story. I hope there's still a beautiful chapter waiting
+              for us.
+            </p>
+            <p>I'm sorry, Julie. I hope you can forgive me someday.</p>
+            <p>Merry Christmas, My Baby. ❤️</p>
+            <p>Made with love, hope, and sincerity,</p>
+            <p class="signature">James Traigo</p>
+          </article>
+          <button class="ruby" id="hug" type="button">One Last Christmas Hug? ❤️</button>
+          <button type="button" class="quiet again" data-go="entrance">
+            <svg class="icon" aria-hidden="true"><use href="#i-replay" /></svg>Back to the beginning
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="note" aria-labelledby="note-title" aria-describedby="note-copy">
+      <button class="close circle" type="button" aria-label="Close message">
+        <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+      </button>
+      <div class="mini-glints" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+      <div id="souvenir" aria-hidden="true"></div>
+      <h2 id="note-title"></h2>
+      <p id="note-copy"></p>
+      <p class="signature">James</p>
+      <button class="small" type="button" id="another">Next memory</button>
+    </dialog>
+    <div id="embrace" hidden>
+      <p role="status">A Christmas hug<br /><em>for you, Julie</em></p>
+    </div>
+    <noscript
+      >Julie, this Christmas story needs JavaScript. Please enable it to open your surprise.</noscript
+    >
+  </body>
+</html>
